@@ -1,6 +1,4 @@
-# Release History
-
-#### v4.0 - July 18, 2013
+### v4.0 - July 18, 2013
 
 * Fixed 4807: UVA - Ingest book collection
 * Fixed 4737: UVA - Ingest additional collection
