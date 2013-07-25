@@ -1,3 +1,15 @@
+### v4.3 - July 25, 2013
+
+* Fixed 4890 - Ingest HathiTrust data into a dev environment
+
+### v4.2 - July 25, 2013
+
+* Fixed 5009 - Ingest USC data
+
+### v4.1 - July 18, 2013
+
+* Changed Virginia books profile "name" field from "virginia" to "virginia_books"
+
 ### v4.0 - July 18, 2013
 
 * Fixed 4807: UVA - Ingest book collection
