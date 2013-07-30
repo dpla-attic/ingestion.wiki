@@ -1,3 +1,9 @@
+### v4.4 - July 30, 2013
+
+* Fixed 5366: Update poll_storage to use couch module
+* Fixed 5365: USC: Extract thumbnails
+* Fixed 5382: Create script to delete all of a provider's documents
+
 ### v4.3 - July 25, 2013
 
 * Fixed 4890 - Ingest HathiTrust data into a dev environment
