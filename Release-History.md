@@ -1,3 +1,7 @@
+### v4.5 - July 30, 2013
+
+* Fixed 5390: USC - Update endpoint URL and remove geocode from pipeline
+
 ### v4.4 - July 30, 2013
 
 * Fixed 5366: Update poll_storage to use couch module
