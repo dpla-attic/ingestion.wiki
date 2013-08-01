@@ -1,3 +1,7 @@
+### v4.6 - August, 2013
+
+* Fixed 5180: Change UIUC endpoint
+
 ### v4.5 - July 30, 2013
 
 * Fixed 5390: USC - Update endpoint URL and remove geocode from pipeline
