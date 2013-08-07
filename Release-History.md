@@ -1,4 +1,8 @@
-### v4.6 - August, 2013
+### v5.0 - August 7, 2013
+
+* Fixed 5391: USC: Better geocoding
+
+### v4.6 - August 1, 2013
 
 * Fixed 5180: Change UIUC endpoint
 
