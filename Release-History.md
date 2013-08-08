@@ -1,3 +1,7 @@
+### v5.1 - August 8, 2013
+
+* Fixed 5465: USC: Fix dates
+
 ### v5.0 - August 7, 2013
 
 * Fixed 5391: USC: Better geocoding
