@@ -1,3 +1,7 @@
+### v5.2 - August 9, 2013
+
+* Fixed 5475: USC: Fix location coordinates
+
 ### v5.1 - August 8, 2013
 
 * Fixed 5465: USC: Fix dates
