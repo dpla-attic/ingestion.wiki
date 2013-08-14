@@ -1,3 +1,11 @@
+### v5.4.2 - August 14, 2013
+
+* Fixed simple service URL for geocode module
+
+### v5.4.1 - August 14, 2013
+
+* Fixed 5507: USC: Fix Geonames URL
+
 ### v5.4 - August 13, 2013
 
 * Fixed 5497: USC: Add latitude check
