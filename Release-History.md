@@ -1,3 +1,11 @@
+### v5.4 - August 13, 2013
+
+* Fixed 5497: USC: Add latitude check
+
+### v5.3 - August 12, 2013
+
+* Fixed 5488: Hathi: Fix parsing of XML files so as not to use so much memory
+
 ### v5.2 - August 9, 2013
 
 * Fixed 5475: USC: Fix location coordinates
