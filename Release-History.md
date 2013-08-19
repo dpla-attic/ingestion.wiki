@@ -1,3 +1,8 @@
+### v6.0 - August 19, 2013
+
+* Fixed 5545: Update test/server_support to support Geonames token
+* Fixed 4890: Ingest HathiTrust data into a dev environment
+
 ### v5.4.2 - August 14, 2013
 
 * Fixed simple service URL for geocode module
