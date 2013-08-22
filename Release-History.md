@@ -1,3 +1,7 @@
+### v6.1.1- August 21, 2013
+
+* Add unit test for getting last ingestion document 
+
 ### v6.1 - August 21, 2013
 
 * Fixed 5567: Couch module function _get_last_ingestion_doc_for does not return last ingestion document
