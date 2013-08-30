@@ -1,4 +1,4 @@
-### v6.1.1- August 25, 2013
+### v6.2- August 25, 2013
 
 * Fix Hathi sourceResource.spatial field 
 
