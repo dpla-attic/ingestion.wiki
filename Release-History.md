@@ -1,3 +1,7 @@
+### v6.1.1- August 25, 2013
+
+* Fix Hathi sourceResource.spatial field 
+
 ### v6.1.1- August 21, 2013
 
 * Add unit test for getting last ingestion document 
