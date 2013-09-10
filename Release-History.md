@@ -1,3 +1,7 @@
+### v7.1- September 9, 2013
+
+* Fixed ISBN extraction in hathi_identify_object module
+
 ### v7.0- September 9, 2013
 
 * Fixed 4644: Refactor poll_profiles
