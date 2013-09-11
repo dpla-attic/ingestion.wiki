@@ -1,8 +1,8 @@
-### v7.1- September 9, 2013
+### v7.1 - September 9, 2013
 
 * Fixed ISBN extraction in hathi_identify_object module
 
-### v7.0- September 9, 2013
+### v7.0 - September 9, 2013
 
 * Fixed 4644: Refactor poll_profiles
 * Fixed 5314: Split out "Fetch" process from poll_profiles
@@ -10,11 +10,11 @@
 * Fixed 5316: Split out "Save" process from poll_profiles
 * Fixed 5683: Hathi: Add thumbnails
 
-### v6.2- August 25, 2013
+### v6.2 - August 25, 2013
 
 * Fixed Hathi sourceResource.spatial field 
 
-### v6.1.1- August 21, 2013
+### v6.1.1 - August 21, 2013
 
 * Added unit test for getting last ingestion document 
 
