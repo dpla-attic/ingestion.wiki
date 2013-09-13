@@ -1,3 +1,7 @@
+### v7.2.1 - September 13, 2013
+
+* Fix UIUC book profile name field
+
 ### v7.2 - September 13, 2013
 
 * Fixed 4789: UIUC - Book collections ingest
