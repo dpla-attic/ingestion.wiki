@@ -1,3 +1,7 @@
+### v7.2 - September 13, 2013
+
+* Fixed 4789: UIUC - Book collections ingest
+
 ### v7.1 - September 9, 2013
 
 * Fixed ISBN extraction in hathi_identify_object module
