@@ -1,6 +1,17 @@
+### v8.1 - September 23, 2013
+
+* Removed log_json references in contentdm_identify_object module
+* Appended to UIUC book dataProvider
+* Fixed ingestion doc id references in scripts
+
+### v8.0 - September 19, 2013
+
+* Fixed marc_to_dpla UIUC book provider
+* Fixed overriding of OAI fetcher metadataPrefix
+
 ### v7.2.1 - September 13, 2013
 
-* Fix UIUC book profile name field
+* Fixed UIUC book profile name field
 
 ### v7.2 - September 13, 2013
 
