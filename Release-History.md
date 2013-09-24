@@ -1,7 +1,7 @@
 ### v8.2 - September 24, 2013
 
-* Update export_database script
-* Update couch module to post records with iterview_batch as limit
+* Updated export_database script
+* Updated couch module to post records with iterview_batch as limit
 
 ### v8.1 - September 23, 2013
 
