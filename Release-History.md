@@ -1,3 +1,7 @@
+### v8.4 - September 26, 2013
+
+* Updated export_database script and view to use provider.name
+
 ### v8.3 - September 26, 2013
 
 * Added BPL profile and updated oai_mods_to_dpla to map BPL
