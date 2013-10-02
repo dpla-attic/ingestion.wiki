@@ -1,3 +1,9 @@
+### v9.0 - October 2, 2013
+
+* Fixed error_msg in fetch_records script
+* Updated oai.py to handle dictionary resumption_token
+* Fixed ingestion document ID references in ingestion scripts
+
 ### v8.4 - September 26, 2013
 
 * Updated export_database script and view to use provider.name
