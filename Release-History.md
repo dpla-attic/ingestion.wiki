@@ -1,3 +1,7 @@
+### v9.1 - October 4, 2013
+
+* Update EDANFetcher to parse Smithsonian XML files in parts
+
 ### v9.0 - October 2, 2013
 
 * Fixed error_msg in fetch_records script
