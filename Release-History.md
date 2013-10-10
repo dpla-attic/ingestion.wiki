@@ -1,3 +1,9 @@
+### v9.4 - October 10, 2013
+
+* Fixed 5084: UVA - ingest uva-lib:628506
+* Fixed 5909: Investigate missing UVA records
+* Excluded uva1 fetcher test from Travis
+
 ### v9.3 - October 7, 2013
 
 * Fixed BPL description transform to handle lists with both string and dictionary values
