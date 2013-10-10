@@ -1,6 +1,15 @@
+### v9.3 - October 7, 2013
+
+* Fixed BPL description transform to handle lists with both string and dictionary values
+
+### v9.2 - October 4, 2013
+
+* Updated enrich_location module to handle lists with both string and dictionary values
+* Added a BPL specific description transform in oai_mods_to_dpla.py
+
 ### v9.1 - October 4, 2013
 
-* Update EDANFetcher to parse Smithsonian XML files in parts
+* Updated EDANFetcher to parse Smithsonian XML files in parts
 
 ### v9.0 - October 2, 2013
 
