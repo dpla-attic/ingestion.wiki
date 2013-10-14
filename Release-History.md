@@ -1,3 +1,9 @@
+### v10.0 - October 14, 2013
+
+* Fixed geocode unit tests
+* Commented out UIUC book profile from test_all_oai_verb_fetchers test
+* Fixed expected_records in IAFetcher
+
 ### v9.6 - October 12, 2013
 
 * Updated IAFetcher to use fetch_url method from internet_archive.py
