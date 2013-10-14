@@ -1,3 +1,12 @@
+### v9.6 - October 12, 2013
+
+* Updated IAFetcher to use fetch_url method from internet_archive.py
+
+### v9.5 - October 11, 2013
+
+* Fixed UVA spatial transform
+* Minimized CouchDB post requests in the save_records script
+
 ### v9.4 - October 10, 2013
 
 * Fixed 5084: UVA - ingest uva-lib:628506
