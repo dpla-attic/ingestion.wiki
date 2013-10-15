@@ -1,3 +1,8 @@
+### v10.1 - October 14, 2013
+
+* Fixed request_more in MWDLFetcher
+* Compressed fetch and enrich directories in the enrich and save scripts
+
 ### v10.0 - October 14, 2013
 
 * Fixed geocode unit tests
