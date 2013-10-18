@@ -1,3 +1,8 @@
+### v10.4 - October 18, 2013
+
+* Added collection statelibrarynorthcarolina to IA profile
+* Fixed stateLocatedIn for various providers
+
 ### v10.3 - October 17, 2013
 
 * Fixed 5970: Slight change to DLG ingest script
