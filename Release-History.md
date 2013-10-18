@@ -1,3 +1,16 @@
+### v10.3 - October 17, 2013
+
+* Fixed 5970: Slight change to DLG ingest script
+* Fixed UVA stateLocatedIn field
+
+### v10.2 - October 15, 2013
+
+* Added profile for Portal to Texas History
+* Added handling of OAI-PMH/error in ListRecords response
+* Added oai_untl_to_dpla module
+* UpdateD couch.py to not iterate over all DPLA database ids
+* Restored UVA fetcher unit tests
+
 ### v10.1 - October 14, 2013
 
 * Fixed request_more in MWDLFetcher
