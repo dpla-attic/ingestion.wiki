@@ -1,3 +1,24 @@
+### v11.0 - November 5, 2013
+
+* Fixed 5459: Reingest NYPL with new crosswalk
+* Fixed 6224: Smithsonian/Global - Update fetchers to return only records and not collection information
+* Updated all post/queries to CouchDB to use batch_size
+
+### v10.7 - October 22, 2013
+
+* Fixed 5855: Ingest North Carolina Digital Heritage
+* Fixed USC dataProvider
+
+### v10.6 - October 21, 2013
+
+* Fixed 5933: ArtStor - New Collection (SSDPLAWashington)
+* Updated IAFetcher to reset page on new collection
+
+### v10.5 - October 20, 2013
+
+* Fixed date transform in oai_untl_to_dpla module
+* Updated couch module to not save unchanged collection documents
+
 ### v10.4 - October 18, 2013
 
 * Added collection statelibrarynorthcarolina to IA profile
@@ -13,7 +34,7 @@
 * Added profile for Portal to Texas History
 * Added handling of OAI-PMH/error in ListRecords response
 * Added oai_untl_to_dpla module
-* UpdateD couch.py to not iterate over all DPLA database ids
+* Updated couch.py to not iterate over all DPLA database ids
 * Restored UVA fetcher unit tests
 
 ### v10.1 - October 14, 2013
