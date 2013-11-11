@@ -1,8 +1,17 @@
+### v11.1 - November 11, 2013
+
+* Fixed 6225: Regenerate views on update
+* Fixed 5769: Change Hathi/ UIUC mapping
+* Fixed 5856: Refactor Hathi fetcher for new poll_profiles
+* Fixed 5651: Hathi data fix post production release
+
 ### v11.0 - November 5, 2013
 
 * Fixed 5459: Reingest NYPL with new crosswalk
 * Fixed 6224: Smithsonian/Global - Update fetchers to return only records and not collection information
 * Updated all post/queries to CouchDB to use batch_size
+
+Notes: Rename IterviewBatch to BatchSize in the CouchDb section of the akara.ini file and set its value to 500.
 
 ### v10.7 - October 22, 2013
 
