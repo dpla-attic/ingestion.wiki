@@ -1,3 +1,11 @@
+### v11.3 - November 14, 2013
+* Fixed Smithsonian stateLocatedIn mapping
+
+### v11.2 - November 13, 2013
+* Fixed 6209: Dashboard database should only contain item-level documents for the last 3 ingestion sequences
+* Fixed 5789: Restrict ingested data to our schema to stop current bloating
+* Fixed startkey and endkey doc._id in iterview queries
+
 ### v11.1 - November 11, 2013
 
 * Fixed 6225: Regenerate views on update
