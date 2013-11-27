@@ -1,3 +1,14 @@
+### v12.1 - November 27, 2013
+
+* Fixed 6223 - IA - URLs which timeout or return a 404 response should be retried at the end of the fetch process
+* Fixed 6129 - DPLA: Fix Portal to Texas History ID mapping
+* Fixed 6490 - Log number of records that failed ingest
+* Added retry logic for MWDL
+
+### v12.0.1 - November 21, 2013
+
+* Fixed poll_storage script
+
 ### v12.0 - November 21, 2013
 
 * Updated set_prop to handle dictionary values
