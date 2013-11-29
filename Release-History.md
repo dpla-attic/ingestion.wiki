@@ -5,6 +5,8 @@
 * Fixed 6490 - Log number of records that failed ingest
 * Added retry logic for MWDL
 
+Notes: Add LogLevel=ERROR in the CouchDb section of the akara.ini file.
+
 ### v12.0.1 - November 21, 2013
 
 * Fixed poll_storage script
