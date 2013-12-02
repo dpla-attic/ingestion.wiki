@@ -1,3 +1,8 @@
+### v13.0 - December 2, 2013
+
+* Fixed 6510 - NARA - Records without collections should still be ingested
+* Fixed 5085 - NARA - new data set
+
 ### v12.1 - November 27, 2013
 
 * Fixed 6223 - IA - URLs which timeout or return a 404 response should be retried at the end of the fetch process
