@@ -1,3 +1,8 @@
+### v13.1 - December 3, 2013
+
+* Fixed 6515 - Don't send deleted records through enrichment pipeline
+* Blacklisted all non-partner collections for PTH
+
 ### v13.0 - December 2, 2013
 
 * Fixed 6510 - NARA - Records without collections should still be ingested
