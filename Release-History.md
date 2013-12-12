@@ -1,3 +1,14 @@
+### v14.0 - December 11, 2013
+
+* Fixed 6491 - Digital Commonwealth - Crosswalk update
+* Fixed 6209 - Dashboard database should only contain item-level documents for the last 3 ingestion sequences
+* Fixed 5651 - Hathi data fix post production release
+
+### v13.1.1 - December 3, 2013
+
+* Added handling of non-string values in move_date_values module
+* Fix test_parse_profiles
+
 ### v13.1 - December 3, 2013
 
 * Fixed 6515 - Don't send deleted records through enrichment pipeline
