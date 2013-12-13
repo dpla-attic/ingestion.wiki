@@ -1,3 +1,9 @@
+### v14.1 - December 12, 2013
+
+* Added stateLocatedIn enrichment for Smithsonian
+* Fixed scdl_enrich_location
+* Updated poll_storage to handle pipe method return tuple
+
 ### v14.0 - December 11, 2013
 
 * Fixed 6491 - Digital Commonwealth - Crosswalk update
