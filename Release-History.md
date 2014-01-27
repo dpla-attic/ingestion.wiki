@@ -1,3 +1,27 @@
+### v16.0 - January 7, 2014
+
+* Fixed 6625
+* Crosswalk fixes for NARA, Hathi, ARTstor, UIUC MARC, and PTH
+* Added handling of error tag in OAI-PMH response
+
+### v15.0 - December 31, 2013
+
+* Fixed Hathi thumbnail URL for HVD
+* Crosswalk fixes for Smithsonian, USC, BHL, KDL and MWDL
+* Hardcoded provider for Hathi
+
+### v14.3 - December 19, 2013
+
+* Hardcoded general CouchDB settings
+* Updated README
+* Changed URL scheme to https in requirements.txt
+* Fixed poll_storage
+* More compare_with_schema module fixes
+
+### v14.2 - December 15, 2013
+
+* Fixed compare_with_schema module
+
 ### v14.1 - December 12, 2013
 
 * Added stateLocatedIn enrichment for Smithsonian
