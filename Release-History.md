@@ -1,6 +1,16 @@
+### v17.0 - January 28, 2014
+
+* Fixed 6786 - Enrichment errors from last Smithsonian ingest
+* Fixed 4675 - Digital Commonwealth - "Finding Aid" in title
+* Fixed 6267 - HATHI: Permanently suppress ALL MDL records
+* Fixed 6880 - MODS to DPLA and OAI/MODS to DPLA set hasView.@id incorrectly
+* Fixed 6752 - Geocode module fails if wrong version of geopy is used
+* Fixed 6758 - SCDL: Fix geocoding of forcibly set coordinates for South Carolina regions
+* Fixed README formatting
+
 ### v16.0 - January 7, 2014
 
-* Fixed 6625
+* Fixed 6625 - IA - Update ingest process according to crosswalk rationalization
 * Crosswalk fixes for NARA, Hathi, ARTstor, UIUC MARC, and PTH
 * Added handling of error tag in OAI-PMH response
 
