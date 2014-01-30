@@ -1,3 +1,9 @@
+### v17.1 - January 30, 2014
+
+* Fixed 6686 - ARTstor: "from" and "until" dates in set_params need to be changed
+* Fixed 6208 - Rollback process should remove dashboard documents
+* Fixed 5789 - Restrict ingested data to our schema to stop current bloating
+
 ### v17.0 - January 28, 2014
 
 * Fixed 6786 - Enrichment errors from last Smithsonian ingest
