@@ -1,3 +1,7 @@
+### v17.2 - January 31, 2014
+
+* Uncomment QA views to allow building during sync method 
+
 ### v17.1 - January 30, 2014
 
 * Fixed 6686 - ARTstor: "from" and "until" dates in set_params need to be changed
