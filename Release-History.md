@@ -1,3 +1,7 @@
+### v18.0 - February 3, 2014
+
+* Fixed 5976 - Install sitemap to allow search engines to crawl individual item pages 
+
 ### v17.2 - January 31, 2014
 
 * Uncomment QA views to allow building during sync method 
