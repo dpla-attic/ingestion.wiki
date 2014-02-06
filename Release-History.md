@@ -1,6 +1,8 @@
 ### v18.0 - February 3, 2014
 
-* Fixed 5976 - Install sitemap to allow search engines to crawl individual item pages 
+* Fixed 5976 - Install sitemap to allow search engines to crawl individual item pages
+
+Notes: In the Rackspace section of akara.ini change ContainerName parameter (not the value) to DPLAContainer and add parameter SitemapContainer with value Sitemap. 
 
 ### v17.2 - January 31, 2014
 
