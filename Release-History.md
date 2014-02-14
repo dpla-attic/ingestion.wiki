@@ -1,3 +1,7 @@
+### v18.1 - February 14, 2014
+
+* Fixed 7122 - Digital Commonwealth contributing institution values gone
+
 ### v18.0 - February 3, 2014
 
 * Fixed 5976 - Install sitemap to allow search engines to crawl individual item pages
