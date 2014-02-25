@@ -1,3 +1,7 @@
+### v19.0 - February 25, 2014
+
+* Fixed 7122 - Digital Commonwealth contributing institution values gone
+
 ### v18.1 - February 14, 2014
 
 * Fixed 7122 - Digital Commonwealth contributing institution values gone
