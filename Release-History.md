@@ -1,3 +1,8 @@
+### v19.1 - February 26, 2014
+
+* Issue 4265 - Added determination of Smithsonian type for physical format
+* Fixed edan_to_dpla.transform_date exception for non-iterable dates
+
 ### v19.0 - February 25, 2014
 
 * Fixed 7122 - Digital Commonwealth contributing institution values gone
