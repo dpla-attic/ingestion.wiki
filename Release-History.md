@@ -1,3 +1,13 @@
+### v20.0 - March 4, 2014
+
+* Fixed 6966 - Run sitemap creation process after Week 4 ingest
+* Fixed 7218 - HathiTrust: tweak to ingest script to remove double commas
+* Fixed 7231 - Add database-export view to views synced by "couch" ingestion module
+* Fixed 7219 - Ingestion: Handle XML parsing exception and output bad lines
+* Fixed 6944 - IA - Fetch process hangs
+
+Notes: Create a Sitemap section in akara.ini and add: SitemapURI=http://sitemaps.dp.la
+
 ### v19.1 - February 26, 2014
 
 * Issue 4265 - Added determination of Smithsonian type for physical format
