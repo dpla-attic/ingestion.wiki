@@ -1,3 +1,6 @@
+### v20.1 - March 5, 2014
+* Fixed 7254 - Fixed class name of instantiated HathiFetcher in create_fetcher
+
 ### v20.0 - March 4, 2014
 
 * Fixed 6966 - Run sitemap creation process after Week 4 ingest
