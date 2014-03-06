@@ -1,5 +1,7 @@
 ### v20.1 - March 5, 2014
 * Fixed 7254 - Fixed class name of instantiated HathiFetcher in create_fetcher
+* Fixed 6624 - UIUC (OAI_DC) - Update ingest process according to crosswalk rationalization
+* Fixed 6622 - MDL - Update ingest process according to crosswalk rationalization
 
 ### v20.0 - March 4, 2014
 
