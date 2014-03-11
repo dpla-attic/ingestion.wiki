@@ -7,14 +7,15 @@
 
 **Upgrading**:
 
-1. Add this line to your akara.ini file:
+* Add this line to your akara.ini file:
 ```
 LogLevel=<level>
 ```
 where \<level\> is DEBUG or INFO (or another logging level, but those are the recommended ones)
 
-2. Re-install Akara so that it uses the DPLA version.  Do `pip uninstall akara` and then `pip install -r requirements.txt`.
+* Re-install Akara so that it uses the DPLA version.  Do `pip uninstall akara` and then `pip install -r requirements.txt`.
 
+* Run the usual `python setup.py install`
 
 ### v20.1 - March 5, 2014
 
