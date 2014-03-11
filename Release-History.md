@@ -1,4 +1,11 @@
+### v20.2 - March 11, 2014
+
+* Fixed 7226 - Change Akara logging to produce smaller logs by default
+* Fixed 6623 - SCDL - Update ingest process according to crosswalk rationalization
+* Fixed 6949 - Create instructions for setting up an ingestion server from scratch
+
 ### v20.1 - March 5, 2014
+
 * Fixed 7254 - Fixed class name of instantiated HathiFetcher in create_fetcher
 * Fixed 6624 - UIUC (OAI_DC) - Update ingest process according to crosswalk rationalization
 * Fixed 6622 - MDL - Update ingest process according to crosswalk rationalization
