@@ -3,6 +3,18 @@
 * Fixed 7226 - Change Akara logging to produce smaller logs by default
 * Fixed 6623 - SCDL - Update ingest process according to crosswalk rationalization
 * Fixed 6949 - Create instructions for setting up an ingestion server from scratch
+* Fixed part of #7155 - Added ret. val. checking, db export per-source file generation
+
+**Upgrading**:
+
+1. Add this line to your akara.ini file:
+```
+LogLevel=<level>
+```
+where \<level\> is DEBUG or INFO (or another logging level, but those are the recommended ones)
+
+2. Re-install Akara so that it uses the DPLA version.  Do `pip uninstall akara` and then `pip install -r requirements.txt`.
+
 
 ### v20.1 - March 5, 2014
 
