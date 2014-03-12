@@ -1,3 +1,15 @@
+### v20.3 - March 12, 2014
+
+* Fixed 7183 - Create an alert if an ingestion adds, deletes, or changes a certain number of records
+
+**Notes**:
+* Add an Alert section to the akara.ini file with To and From parameters:
+```
+[Alert]
+To=<Comma-separated email addresses to receive alert emails>
+From=<Email address of alert email sender, ie no-reply@dpla>
+```
+
 ### v20.2 - March 11, 2014
 
 * Fixed 7226 - Change Akara logging to produce smaller logs by default
@@ -31,7 +43,12 @@ where \<level\> is DEBUG or INFO (or another logging level, but those are the re
 * Fixed 7219 - Ingestion: Handle XML parsing exception and output bad lines
 * Fixed 6944 - IA - Fetch process hangs
 
-Notes: Create a Sitemap section in akara.ini and add: SitemapURI=http://sitemaps.dp.la
+**Notes**:
+* Create a Sitemap section in akara.ini
+```
+[Sitemap]
+SitemapURI=http://sitemaps.dp.la
+```
 
 ### v19.1 - February 26, 2014
 
