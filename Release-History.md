@@ -7,7 +7,7 @@
 
 **Upgrading**:
 
-* Add this line to your akara.ini file:
+* Add this line to the Akara section of your akara.ini file:
 ```
 LogLevel=<level>
 ```
