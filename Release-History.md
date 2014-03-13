@@ -1,3 +1,7 @@
+### v20.4 - March 12, 2014
+
+* Refs #7169 - add `regionaldigitzationmass` to Internet Archive profile
+
 ### v20.3 - March 12, 2014
 
 * Fixed 7183 - Create an alert if an ingestion adds, deletes, or changes a certain number of records
