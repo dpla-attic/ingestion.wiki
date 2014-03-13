@@ -5,6 +5,7 @@
 ### v20.4.1 - March 12, 2014
 
 * Refs #7169 - add `regionaldigitzationmass` to Internet Archive profile
+* Fix an error with the ia_fetcher
 
 ### v20.3 - March 12, 2014
 
