@@ -1,4 +1,4 @@
-### v20.4 - March 12, 2014
+### v20.4.1 - March 12, 2014
 
 * Refs #7169 - add `regionaldigitzationmass` to Internet Archive profile
 
