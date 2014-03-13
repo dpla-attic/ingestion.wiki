@@ -1,3 +1,7 @@
+### v20.5 - March 13, 2014
+
+* Fixed #7197 - Improved type mapping for enrich-type module
+
 ### v20.4.1 - March 12, 2014
 
 * Refs #7169 - add `regionaldigitzationmass` to Internet Archive profile
