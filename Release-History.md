@@ -1,3 +1,12 @@
+### v21.0 - March 19, 2014
+
+* Fixed #7329 - Iterify OAI-PMH/ListRecords/record & fix location_transform_bpl
+* Fixed #7256 - Smithsonian missing titles
+* Resolved #7315 - Print counts and error if alert email fails
+* Set blacklist for BPL metasets; lower threshold for old DC endpoint
+* Removed obsolete scripts
+* Added speed.py to report on elapsed time from access log
+
 ### v20.5 - March 13, 2014
 
 * Fixed #7197 - Improved type mapping for enrich-type module
