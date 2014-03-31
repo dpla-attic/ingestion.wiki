@@ -1,3 +1,21 @@
+### v22.0 - March 31, 2014
+
+* Added threading to enrich_records (#7282)
+* Added catch for incomplete read in database export (#7155)
+* Added catch for undefined sourceResource in enrich-type.
+* Fixed Google thumbnail image URL in test for hathi_identify_object
+
+**Upgrading**:
+
+Add the following lines to your akara.ini file:
+```
+[Enrichment]
+QueueSize=4
+ThreadCount=4
+```
+These are suggested numbers for a start.  You can experiment with increasing them.
+
+
 ### v21.0 - March 19, 2014
 
 * Fixed #7329 - Iterify OAI-PMH/ListRecords/record & fix location_transform_bpl
