@@ -1,3 +1,14 @@
+### v23.0 - April 12, 2014
+
+* Changed view syncing to speed up save, delete, and
+  backup (#7487)
+* Changed Akara MaxServers and MaxRequestsPerServer
+* Added "moving image" to type conversion keywords.
+* Partial fix for 7491 ("sound recording" vs "sound")
+* Fix 7491: Delete sourceResource/type if type not
+  found and default is None
+* Add enrich-type unit tests
+
 ### v22.1 - April 4, 2014
 
 Changes for new BPL, Digital Commonwealth sites; Geocoding fixes
