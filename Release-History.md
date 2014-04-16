@@ -1,3 +1,7 @@
+### v23.1 - April 16, 2014
+
+* Added missing check_counts to poll_storage.py
+
 ### v23.0 - April 12, 2014
 
 * Changed view syncing to speed up save, delete, and
