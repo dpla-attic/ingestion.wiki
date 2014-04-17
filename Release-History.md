@@ -1,3 +1,9 @@
+### v23.2 - April 17, 2014
+
+* Changes for new NYPL API, incl. multithreaded fetcher (#7773)
+* Changed primo-to-dpla (MWDL) to use facets/rsrctype for type (#7441)
+* Fixed tests
+
 ### v23.1 - April 16, 2014
 
 * Added missing check_counts to poll_storage.py
