@@ -1,3 +1,12 @@
+### v23.3 - April 25, 2014
+
+* Added exclusion of IA "collection"-type records (#6731)
+* Added Cambridge Public Library to IA profile (#7502)
+* Fixed test for list in dpla-list-records.listrecords.
+* Lowered MWDL bulkSize parameter to 500, from 1000 (#7486)
+* Modified test_all_oai_verb_fetchers to fetch only a few profiles
+* Changed automated tests to retain Akara directory
+
 ### v23.2 - April 17, 2014
 
 * Changes for new NYPL API, incl. multithreaded fetcher (#7773)
