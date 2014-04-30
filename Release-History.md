@@ -1,3 +1,11 @@
+### v24.0 - April 30, 2014
+
+* Fixed call to couch.sync_couch_views() in sync_couch_views.py
+* Added movingimage (w/out space) to type config
+* Updated Artstor profile to fix dataProvider, spatial
+* Changed artstor_identify_object recognition of thumbnail images
+* Fixed potentially undeclared variable in poll_storage
+
 ### v23.3 - April 25, 2014
 
 * Added exclusion of IA "collection"-type records (#6731)
