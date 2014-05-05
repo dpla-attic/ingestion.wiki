@@ -1,3 +1,8 @@
+### v24.1 - May 5, 2014
+
+* Fixed OAI-PMH fetcher memory leak; added fetcher tests (#5483)
+* Added "photographer" to NYPL creator terms (#7512)
+
 ### v24.0 - April 30, 2014
 
 * Fixed call to couch.sync_couch_views() in sync_couch_views.py
