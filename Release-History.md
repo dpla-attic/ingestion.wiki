@@ -1,3 +1,10 @@
+### v25.0 - May 15, 2014
+
+* Exception handling, OAI fetch; fixed MODS key error (#7524)
+* Print error when posting to the database fails (#7509)
+* Fixed geocode tests, because Bing response has changed
+* Added uses_network attribute to tests
+
 ### v24.1 - May 5, 2014
 
 * Fixed OAI-PMH fetcher memory leak; added fetcher tests (#5483)
