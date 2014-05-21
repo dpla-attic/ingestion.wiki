@@ -1,3 +1,8 @@
+### v25.1 - May 21, 2014
+
+* Skip geocoding for generic "United States" (#6794)
+* Fix ARTStor format field (#4251)
+
 ### v25.0 - May 15, 2014
 
 * Exception handling, OAI fetch; fixed MODS key error (#7524)
