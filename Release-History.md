@@ -2,6 +2,18 @@
 
 * Skip geocoding for generic "United States" (#6794)
 * Fix ARTStor format field (#4251)
+* Initial mapping for GPO and geocoding fixes
+* Add automation of bulk data upload (#4776)
+
+Upgrading:
+* Create the "bulk_download" CouchDB database.  For example,
+  ```
+  $ curl -X PUT "http://user:pw@couchserver:5984/bulk_download"
+  ```
+* Load that database's views:
+  ```
+  $ python scripts/sync_couch_views.py bulk_download
+  ```
 
 ### v25.0 - May 15, 2014
 
