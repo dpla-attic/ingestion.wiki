@@ -3,6 +3,11 @@
 * Changed database export's use of views (7155)
 * Have pip use DPLA mirror of Zepheira zenpub
 
+Upgrading:
+Update the "dpla" CouchDB database's views:
+```
+$ python scripts/sync_couch_views.py dpla
+```
 
 ### v25.1 - May 21, 2014
 
