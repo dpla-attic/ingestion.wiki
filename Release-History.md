@@ -1,3 +1,9 @@
+### v26.0 - May 28, 2014
+
+* Changed database export's use of views (7155)
+* Have pip use DPLA mirror of Zepheira zenpub
+
+
 ### v25.1 - May 21, 2014
 
 * Skip geocoding for generic "United States" (#6794)
