@@ -7,6 +7,19 @@
 * #7520: Added parsing capabilities to enrich_earliest_date 
 * Reinstate human-readable byte count to bulk-file database record
 
+Upgrading:
+
+Run `pip` to install the new packages for JSON Schema support:
+```
+$ pip install -r requirements.txt
+```
+
+Update the "dpla" CouchDB database's views:
+```
+$ python scripts/sync_couch_views.py dpla
+```
+
+
 ### v26.0 - May 28, 2014
 
 * Changed database export's use of views (7155)
