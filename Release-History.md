@@ -1,3 +1,12 @@
+### v26.1.1 - May 29, 2014
+
+* #7289, #7319: Add validation against MAPv3 JSON Schema and supporting views
+* #3062: Add views to report missing properties
+* #7493: Add global count views
+* #4586: remove operations on `aggregatedCHO` in Smithsonian profile
+* #7520: Added parsing capabilities to enrich_earliest_date 
+* Reinstate human-readable byte count to bulk-file database record
+
 ### v26.0 - May 28, 2014
 
 * Changed database export's use of views (7155)
