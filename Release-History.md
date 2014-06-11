@@ -1,3 +1,7 @@
+### v26.2 - May 31, 2014
+
+* Remove global views (refs #7493)
+
 ### v26.1.1 - May 29, 2014
 
 * #7289, #7319: Add validation against MAPv3 JSON Schema and supporting views
