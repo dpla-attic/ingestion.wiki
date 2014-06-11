@@ -1,3 +1,8 @@
+### v27.0 - June 11, 2014
+
+* In couch.Couch._get_bulk_download_doc(), handle empty result or missing view
+* Fixed in hathi_fetcher: parsed_docs should always be a list (#7559)
+
 ### v26.2 - May 31, 2014
 
 * Remove global views (refs #7493)
