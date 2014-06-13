@@ -1,3 +1,7 @@
+### v27.0.1 - June 13, 2014
+
+* Fix enrich_date to handle dates < 1900 (#7562)
+
 ### v27.0 - June 11, 2014
 
 * In couch.Couch._get_bulk_download_doc(), handle empty result or missing view
