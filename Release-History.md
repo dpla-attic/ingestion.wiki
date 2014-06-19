@@ -1,3 +1,11 @@
+### v27.1 - June 19, 2014
+
+* Refactor to-dpla modules into mapper classes ([#6563](https://issues.dp.la/issues/6563))
+* Added test for pre-1900 dates in enrich_date ([#7562](https://issues.dp.la/issues/7562))
+* Fixed problems with pipeline lacking "/" character ([#7565](https://issues.dp.la/issues/7565))
+* Fix JSON-LD `@context` issues ([#6919](https://issues.dp.la/issues/6919))
+
+
 ### v27.0.1 - June 13, 2014
 
 * Fix enrich_date to handle dates < 1900 (#7562)
