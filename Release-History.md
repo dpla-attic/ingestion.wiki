@@ -1,3 +1,7 @@
+### v28.0 - June 16, 2014
+
+* Improved exception handling in couch module (#7486)
+
 ### v27.1 - June 19, 2014
 
 * Refactor to-dpla modules into mapper classes ([#6563](https://issues.dp.la/issues/6563))
