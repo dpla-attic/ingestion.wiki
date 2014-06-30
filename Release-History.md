@@ -1,3 +1,8 @@
+### v28.1 - June 30, 2014
+
+* Updated export file structure ([#7540](https://issues.dp.la/issues/7540))
+* Minor refactoring, *-to-dpla modules ([#6563](https://issues.dp.la/issues/6563))
+
 ### v28.0 - June 26, 2014
 
 * Improved exception handling in couch module (#7486)
