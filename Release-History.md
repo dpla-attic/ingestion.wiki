@@ -1,4 +1,4 @@
-### v28.1 - June 30, 2014
+### [v28.1](../../releases/tag/v28.1) - June 30, 2014
 
 * Updated export file structure ([#7540](https://issues.dp.la/issues/7540))
 * Minor refactoring, *-to-dpla modules ([#6563](https://issues.dp.la/issues/6563))
