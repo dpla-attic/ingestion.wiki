@@ -1,4 +1,4 @@
-### v28.0 - June 16, 2014
+### v28.0 - June 26, 2014
 
 * Improved exception handling in couch module (#7486)
 
