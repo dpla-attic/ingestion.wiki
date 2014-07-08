@@ -1,3 +1,7 @@
+### [v29.0](../../releases/tag/v29.0) - July 8, 2014
+
+* Fixes to mapper classes ([#7581](https://issues.dp.la/issues/7581) and [#7589](https://issues.dp.la/issues/7589))
+
 ### [v28.1](../../releases/tag/v28.1) - June 30, 2014
 
 * Updated export file structure ([#7540](https://issues.dp.la/issues/7540))
