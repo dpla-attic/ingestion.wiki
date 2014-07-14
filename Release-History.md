@@ -1,3 +1,8 @@
+### [v29.1](../../releases/tag/v29.1) - July 14, 2014
+
+* Improved date parsing in marc_mapper and enrich_date ([#7530](https://issues.dp.la/issues/7530))
+* Added sets to Artstor ([#7550](https://issues.dp.la/issues/7550))
+
 ### [v29.0](../../releases/tag/v29.0) - July 8, 2014
 
 * Fixes to mapper classes ([#7581](https://issues.dp.la/issues/7581) and [#7589](https://issues.dp.la/issues/7589))
