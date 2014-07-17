@@ -1,3 +1,9 @@
+### [v29.2](../../releases/tag/v29.2) - July 17, 2014
+
+* Updated mapv3 schema for validation
+* Updated fetcher, mapper, profile for MWDL upgrade ([#6610](https://issues.dp.la/issues/6610))
+* Include all "content" type note values in description for NCDHC ([#7594](https://issues.dp.la/issues/7594))
+
 ### [v29.1](../../releases/tag/v29.1) - July 14, 2014
 
 * Improved date parsing in marc_mapper and enrich_date ([#7530](https://issues.dp.la/issues/7530))
