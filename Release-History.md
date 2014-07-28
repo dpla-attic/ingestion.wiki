@@ -1,3 +1,8 @@
+### [v30.0](../../releases/tag/v30.0) - July 28, 2014
+
+* Added parsing of intermediateProvider, added MHL ([#7588](https://issues.dp.la/issues/7588))
+* Changed NCDHC ("digitalnc") endpoint_url ([#7552](https://issues.dp.la/issues/7552))
+
 ### [v29.2](../../releases/tag/v29.2) - July 17, 2014
 
 * Updated mapv3 schema for validation
