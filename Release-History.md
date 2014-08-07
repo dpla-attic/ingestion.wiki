@@ -1,3 +1,16 @@
+### [v31.0](../../releases/tag/v31.0) - August 7, 2014
+
+* Added Boston Library Consortium to IA intermediateProviders (#7595)
+* Changed JSON Schema for validation (#7590)
+* Fixed uiuc_book URL in test, and re-enabled test
+* Re-enabled fetcher tests
+* Refactored copy_prop module (#7130)
+* Removed uses_network attributes from tests that use local files
+* Refactored enrich_language module (#7618)
+* Fix tests based on enrich_language refactoring
+* Refactored Primo and added Getty (#7603, #7604)
+* Fixed MWDL fetcher test
+
 ### [v30.0](../../releases/tag/v30.0) - July 28, 2014
 
 * Added parsing of intermediateProvider, added MHL ([#7588](https://issues.dp.la/issues/7588))
