@@ -1,3 +1,8 @@
+### [v31.1](../../releases/tag/v31.1) - August 7, 2014
+
+* Removed "nonSort" from BPL title mapping (#7570)
+* Removed cleanup and lookup language enrichments from Getty profile 
+
 ### [v31.0](../../releases/tag/v31.0) - August 7, 2014
 
 * Added Boston Library Consortium to IA intermediateProviders (#7595)
