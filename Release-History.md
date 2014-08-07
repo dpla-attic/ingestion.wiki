@@ -7,7 +7,7 @@
 * Refactored copy_prop module (#7130)
 * Removed uses_network attributes from tests that use local files
 * Refactored enrich_language module (#7618)
-* Fix tests based on enrich_language refactoring
+* Fixed tests based on enrich_language refactoring
 * Refactored Primo and added Getty (#7603, #7604)
 * Fixed MWDL fetcher test
 
