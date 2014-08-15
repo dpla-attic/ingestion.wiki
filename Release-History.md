@@ -1,3 +1,15 @@
+### [v31.2](../../releases/tag/v31.2) - August 15, 2014
+
+* Fixed stripping of brackets in displayDate ([#7598](https://issues.dp.la/issues/7598))
+* Updated date and temporal mapping ([#7612](https://issues.dp.la/issues/7612))
+* Refactored views to eliminate separate *_count views ([#7545](https://issues.dp.la/issues/7545))
+
+**Upgrading**: This is being released alongside an update to the
+platform (API) application, which changes the QA interface's
+generation of reports.  The sync_couch_views.py script should
+be run against the 'dpla' database, ideally before the views are
+actually needed.
+
 ### [v31.1](../../releases/tag/v31.1) - August 7, 2014
 
 * Removed "nonSort" from BPL title mapping (#7570)
