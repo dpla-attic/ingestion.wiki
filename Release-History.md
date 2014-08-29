@@ -1,3 +1,20 @@
+**Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
+
+### [v32.0.0](../../releases/tag/v32.0.0) - August 29, 2014
+
+* Remove old Digital Commonwealth profile ([#7633](https://issues.dp.la/issues/7633))
+* Have BPL enrichment remove finding aids ([#7639](https://issues.dp.la/issues/7639))
+* Update geocode module to set 'name' property and add unit tests ([#7607](https://issues.dp.la/issues/7607))
+* Add SCDLCharlestonMapper for object mapping ([#7651](https://issues.dp.la/issues/7651))
+* UTC timestamps everywhere; fix sitemaps ([#7657](https://issues.dp.la/issues/7657))
+
+#### Upgrading
+
+Add the following line to your akara.ini file in the `[Sitemap]` section:
+```
+SitemapPath=<Path to a writable local directory for sitemap files>
+```
+
 ### [v31.2](../../releases/tag/v31.2) - August 15, 2014
 
 * Fixed stripping of brackets in displayDate ([#7598](https://issues.dp.la/issues/7598))
