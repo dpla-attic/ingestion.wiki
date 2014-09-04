@@ -8,6 +8,14 @@
 * Enable/disable building of QA views (refs [#7545](https://issues.dp.la/issues/7545))
 * Add docstrings to explain shred module ([#7613](https://issues.dp.la/issues/7613))
 
+#### Upgrading
+
+Add the following line to your akara.ini file in the `[CouchDb]` section:
+```
+SyncQAViews=<Either True or False; if missing QA views will be synced by default>
+```
+
+
 ### [v32.0.0](../releases/tag/v32.0.0) - August 29, 2014
 
 * Remove old Digital Commonwealth profile ([#7633](https://issues.dp.la/issues/7633))
