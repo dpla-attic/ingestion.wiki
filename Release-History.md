@@ -3,7 +3,7 @@
 ### [v32.1.0](../releases/tag/v32.1.0) - September 4, 2014
 
 * Complete GPO profile ([#7519](https://issues.dp.la/issues/7519))
-* Fix authority_condition in OAIMODSMapper.map_format() ([#7673](https://issues.dp.la/issues/7673))
+* Fix `authority_condition` in `OAIMODSMapper.map_format()` ([#7673](https://issues.dp.la/issues/7673))
 * Hathi: fix removal of `</collection>` when fetching ([#7678](https://issues.dp.la/issues/7678))
 * Enable/disable building of QA views (refs [#7545](https://issues.dp.la/issues/7545))
 * Add docstrings to explain shred module ([#7613](https://issues.dp.la/issues/7613))
