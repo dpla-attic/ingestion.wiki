@@ -53,27 +53,27 @@ actually needed.
 * Refactored Primo and added Getty (#7603, #7604)
 * Fixed MWDL fetcher test
 
-### [v30.0](../../releases/tag/v30.0) - July 28, 2014
+### [v30.0](../releases/tag/v30.0) - July 28, 2014
 
 * Added parsing of intermediateProvider, added MHL ([#7588](https://issues.dp.la/issues/7588))
 * Changed NCDHC ("digitalnc") endpoint_url ([#7552](https://issues.dp.la/issues/7552))
 
-### [v29.2](../../releases/tag/v29.2) - July 17, 2014
+### [v29.2](../releases/tag/v29.2) - July 17, 2014
 
 * Updated mapv3 schema for validation
 * Updated fetcher, mapper, profile for MWDL upgrade ([#6610](https://issues.dp.la/issues/6610))
 * Include all "content" type note values in description for NCDHC ([#7594](https://issues.dp.la/issues/7594))
 
-### [v29.1](../../releases/tag/v29.1) - July 14, 2014
+### [v29.1](../releases/tag/v29.1) - July 14, 2014
 
 * Improved date parsing in marc_mapper and enrich_date ([#7530](https://issues.dp.la/issues/7530))
 * Added sets to Artstor ([#7550](https://issues.dp.la/issues/7550))
 
-### [v29.0](../../releases/tag/v29.0) - July 8, 2014
+### [v29.0](../releases/tag/v29.0) - July 8, 2014
 
 * Fixes to mapper classes ([#7581](https://issues.dp.la/issues/7581) and [#7589](https://issues.dp.la/issues/7589))
 
-### [v28.1](../../releases/tag/v28.1) - June 30, 2014
+### [v28.1](../releases/tag/v28.1) - June 30, 2014
 
 * Updated export file structure ([#7540](https://issues.dp.la/issues/7540))
 * Minor refactoring, *-to-dpla modules ([#6563](https://issues.dp.la/issues/6563))
