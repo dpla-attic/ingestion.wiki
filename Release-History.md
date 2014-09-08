@@ -1,5 +1,11 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v32.2.0](../releases/tag/v32.2.0) - September 8, 2014
+
+* Have save_records.py use sync_qa_views (fixes #7680)
+* GPO: Set URI for object property (refs #7519)
+* Cleanup unused/out of date code (fixes #7645, #7677)
+
 ### [v32.1.0](../releases/tag/v32.1.0) - September 4, 2014
 
 * Complete GPO profile ([#7519](https://issues.dp.la/issues/7519))
