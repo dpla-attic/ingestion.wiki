@@ -2,9 +2,9 @@
 
 ### [v32.2.0](../releases/tag/v32.2.0) - September 8, 2014
 
-* Have save_records.py use sync_qa_views (fixes #7680)
-* GPO: Set URI for object property (refs #7519)
-* Cleanup unused/out of date code (fixes #7645, #7677)
+* Have save_records.py use sync_qa_views (fixes [#7680](https://issues.dp.la/issues/7680))
+* GPO: Set URI for object property (refs [#7519](https://issues.dp.la/issues/7519))
+* Cleanup unused/out of date code (fixes [#7645](https://issues.dp.la/issues/7645), [#7677](https://issues.dp.la/issues/7677))
 
 ### [v32.1.0](../releases/tag/v32.1.0) - September 4, 2014
 
