@@ -1,5 +1,18 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.0.0](../releases/tag/v33.0.0) - September 11, 2014
+
+* Set log level for couch.py (fixes [#7688](https://issues.dp.la/issues/7688))
+* Maintain Primo URL/params better (ref [#7654](https://issues.dp.la/issues/7654))
+* Add module to strip HTML tags ([#7636](https://issues.dp.la/issues/7636))
+* Refactor Couch object for sync_qa_views property (ref [#7545](https://issues.dp.la/issues/7545))
+
+#### Upgrading
+
+Run `pip install -r requirements.txt` in addition to the usual steps, before restarting Akara.
+
+Optional:  set the new `LogLevel` property in `akara.ini`, per README.md.
+
 ### [v32.2.0](../releases/tag/v32.2.0) - September 8, 2014
 
 * Have save_records.py use sync_qa_views (fixes [#7680](https://issues.dp.la/issues/7680))
