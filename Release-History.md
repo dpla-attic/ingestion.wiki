@@ -1,5 +1,12 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.0.2](../releases/tag/v33.0.2) - September 22, 2014
+
+* Fix UTC timestamp regression [#7699](https://issues.dp.la/issues/7699)
+* Fix dedupe value exception to handle non-strings [#7700](https://issues.dp.la/issues/7700)
+* Allow "physical object" to type mapping and update validation [#7663](https://issues.dp.la/issues/7663)
+* Parallelize tests to isolate those connecting externally
+
 ### [v33.0.1](../releases/tag/v33.0.1) - September 15, 2014
 
 * IA: Add Montana State Library collection 
