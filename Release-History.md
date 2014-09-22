@@ -7,6 +7,10 @@
 * Allow "physical object" to type mapping and update validation [#7663](https://issues.dp.la/issues/7663)
 * Parallelize tests to isolate those connecting externally
 
+#### Upgrading
+
+Run `pip install -r requirements.txt` in addition to the usual steps, before restarting Akara.
+
 ### [v33.0.1](../releases/tag/v33.0.1) - September 15, 2014
 
 * IA: Add Montana State Library collection 
