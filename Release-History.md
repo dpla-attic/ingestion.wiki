@@ -1,5 +1,9 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.1.1](../releases/tag/v33.1.1) - September 24, 2014
+
+* DigitalNC: Override DigitalNCMapper super's map_format (#29, refs [#7656](https://issues.dp.la/issues/7656)
+
 ### [v33.1.0](../releases/tag/v33.1.0) - September 23, 2014
 
 * Geocoding refactor ([#7664](https://issues.dp.la/issues/7664), [#7643](https://issues.dp.la/issues/7643), [#7640](https://issues.dp.la/issues/7640)):
