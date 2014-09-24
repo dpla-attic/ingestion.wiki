@@ -2,7 +2,7 @@
 
 ### [v33.1.1](../releases/tag/v33.1.1) - September 24, 2014
 
-* DigitalNC: Override DigitalNCMapper super's map_format (#29, refs [#7656](https://issues.dp.la/issues/7656)
+* DigitalNC: Override DigitalNCMapper super's map_format (#29, refs [#7656](https://issues.dp.la/issues/7656))
 
 ### [v33.1.0](../releases/tag/v33.1.0) - September 23, 2014
 
