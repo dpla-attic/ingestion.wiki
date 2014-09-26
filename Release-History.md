@@ -4,7 +4,7 @@
 
 * SCDL single-source profile [#7647](https://issues.dp.la/issues/7647)
 * Add strip_html pipeline module to all profiles [#7636](https://issues.dp.la/issues/7636)
-* Geocoding bug fixes: (refs [#7705](https://issues.dp.la/issues/))
+* Geocoding bug fixes: (refs [#7705](https://issues.dp.la/issues/7705))
     * Add retries and logging to Geonames requests
     * Fix Geonames webservice URI
     * Fix critical bug in `Place.merge_related()`
