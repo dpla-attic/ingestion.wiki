@@ -1,5 +1,11 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.2.0](../releases/tag/v33.2.0) - October 31, 2014
+
+* IA: generate sourceResource.title correctly (fixes [#7708](https://issues.dp.la/issues/7708)) 
+* IA: Add YIVO Institute Library (fixes [#7735](https://issues.dp.la/issues/7735))
+* Remove old SCDL-specific code (refs [#7647](https://issues.dp.la/issues/7647)) 
+
 ### [v33.1.6](../releases/tag/v33.1.6) - October 1, 2014
 
 * Add Missouri Hub profile [#7617](https://issues.dp.la/issues/7617)
