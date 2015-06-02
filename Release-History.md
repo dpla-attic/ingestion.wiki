@@ -1,5 +1,9 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.3.0](../releases/tag/v33.3.0) - June 2, 2015
+
+* Add MDL and CDL providers
+
 ### [v33.2.3](../releases/tag/v33.2.3) - April 13, 2015
 
 * Fix move_date_values to properly iterify incoming values
