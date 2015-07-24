@@ -1,5 +1,9 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.5.1](../releases/tag/v33.5.1) - July 24, 2015
+
+* Fix source of NYPL rights
+
 ### [v33.5.0](../releases/tag/v33.5.0) - July 20, 2015
 
 * Add Artstor sets
