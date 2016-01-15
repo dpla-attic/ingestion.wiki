@@ -1,5 +1,18 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.8.0](../releases/tag/v33.8.0) - Dec 21, 2015
+
+* Change MWDL blacklist (ref #8216) and modify bulk export steps
+
+### [v33.7.3](../releases/tag/v33.7.3) - Dec 21, 2015
+
+* Harvard: change data provider for "cna" set (refs #8172)
+* Digital Commonwealth: don't map alternative title (refs #7990)
+
+### [v33.7.2](../releases/tag/v33.7.2) - Dec 2, 2015
+
+* [IA] add Frick Art Reference Library
+
 ### [v33.7.0](../releases/tag/v33.7.0) - Oct 26, 2015
 
 * Map type 'mixed material' to ['image', 'text']. Refs [#8043](https://issues.dp.la/issues/8043)
