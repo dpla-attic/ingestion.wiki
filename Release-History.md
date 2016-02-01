@@ -1,5 +1,9 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.8.1](../releases/tag/v33.8.1) - Feb 1, 2016
+
+* Update Missouri and MWDL profiles.  Fix MWDL timeouts and fix location of Missouri PMH endpoint.
+
 ### [v33.8.0](../releases/tag/v33.8.0) - Dec 21, 2015
 
 * Change MWDL blacklist (ref #8216) and modify bulk export steps
