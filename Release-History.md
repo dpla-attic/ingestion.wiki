@@ -1,5 +1,9 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.8.4](../releases/tag/v33.8.4) - Jul 05, 2016
+* Add SSDPLARhode set to ArtStor profile
+* Add set_params for SSDPLARhode
+
 ### [v33.8.3](../releases/tag/v33.8.3) - Mar 29, 2016
 
 * Fixup enrich_date delimited-month test
