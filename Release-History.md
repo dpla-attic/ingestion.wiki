@@ -1,5 +1,8 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.8.7](../releases/tag/v33.8.7) - Sep 23, 2016
+* Update the metadata prefix for Indiana and add the prefix to QDC metadata field mapping
+
 ### [v33.8.6](../releases/tag/v33.8.6) - Sep 12, 2016
 * Create QDC mapping for Indiana (refs #8514)
 * Add set SSDPLABennington to ArtStor (refs #8553)
