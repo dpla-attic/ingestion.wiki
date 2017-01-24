@@ -1,5 +1,14 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.8.9](../releases/tag/v33.8.9) - Jan 24, 2017
+* Add ESDN as a provider
+* OAI harvester supports resumptionTokens in ListSets
+* Patched an error in the mapping of NYPL's standardized rightsstatements.org values 
+* Update GPO endpoint in profile
+* Update copyright dates in project
+* Update SCDL collection mapping 
+* Update Michigan date mapping
+
 ### [v33.8.8](../releases/tag/v33.8.8) - Dec 20, 2016
 * Add Michigan, Illinois and Wisconsin as providers 
 * Add mapping for NYPL's rightsstatements.org values 
