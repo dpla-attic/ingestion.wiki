@@ -1,5 +1,14 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.9.1](../releases/tag/v33.9.1) - Feb 10, 2017
+* Add Wisconsin as a provider
+* Add CDL fetcher 
+* Fix bug in fetcher.py that was prevented harvesting from endpoints that use https://
+* Update to akara.conf.template to remove unneeded geocoding config
+
+### [v33.9.0](../releases/tag/v33.9.) - 
+* 
+
 ### [v33.8.9](../releases/tag/v33.8.9) - Jan 24, 2017
 * Add ESDN as a provider
 * OAI harvester supports resumptionTokens in ListSets
