@@ -1,5 +1,13 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.10.3](../releases/tag/v33.10.3) - Apr 06, 2017
+* Add 10 set to ESDN
+* Add Pennsylvania as a provider
+* Select-id enrichment now accepts an optional parameter to exclude the provider prefix from DPLA id construction. 
+
+### [v33.10.2](../releases/tag/v33.10.2) - 
+*
+
 ### [v33.10.1](../releases/tag/v33.10.1) - Mar 15, 2017
 * Remove validate_mapv3 enrichment 
 * Add new sets to ArtStor 
