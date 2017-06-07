@@ -1,5 +1,14 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.11.2](../releases/tag/v33.11.2) - June 7, 2017
+* ESDN rights mapping changes
+* ESDN sets update
+* Tweaks to Maryland
+
+### [v33.11.1](../releases/tag/v33.11.1) - May 24, 2017
+* Adds Maryland
+* Tweaks to Tennesee profile
+
 ### [v33.11.0](../releases/tag/v33.11.0) - May 17, 2017
 * Updates to Artstor sets
 * Adds Tennesee
