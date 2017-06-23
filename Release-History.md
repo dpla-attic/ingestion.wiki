@@ -1,5 +1,12 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
+### [v33.11.3](../releases/tag/v33.11.3) - June 23, 2017
+* IA Fetcher rewrite
+* Removed obsolete IA code
+* Fix to PA mapping for intermediate providers
+* Added remove property enrichment
+* NCDHC mapping update
+
 ### [v33.11.2](../releases/tag/v33.11.2) - June 7, 2017
 * ESDN rights mapping changes
 * ESDN sets update
