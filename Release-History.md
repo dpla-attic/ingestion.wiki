@@ -1,6 +1,6 @@
 **Effective v32.0.0, version numbers follow a [semantic versioning scheme](http://semver.org/).**  Major numbers will be incremented whenever effort is required for upgrading, such as changing a configuration file, upgrading dependencies, and so on.  Minor numbers will be incremented in most cases, for new features or combinations of features and bugfixes, and patchlevel numbers will be increased when the only changes are bugfixes.
 
-### [v33.11.6](../releases/tag/v33.11.6) - July 18, 2017
+### [v33.11.6.1](../releases/tag/v33.11.6.1) - July 18, 2017
 * Added set to Artstor profile
 
 ### [v33.11.5](../releases/tag/v33.11.5) - July 14, 2017
